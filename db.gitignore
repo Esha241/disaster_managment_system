@@ -1,0 +1,9 @@
+# Ignore sensitive database config if customized per server
+# db.php
+
+# Environment variables
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
